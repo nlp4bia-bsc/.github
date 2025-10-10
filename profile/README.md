@@ -3,7 +3,6 @@ The Natural Language Processing for Biomedical Information Analysis (NLP4BIA) te
 
 🌐 Learn more about our team, projects, and publications at BSC and TEMU:
 - https://www.bsc.es/discover-bsc/organisation/research-departments/nlp-biomedical-information-analysis
-- https://temu.bsc.es/
 
 This GitHub organization hosts tools related to our NLP efforts, covering tasks such as named entity recognition (NER), entity linking and normalization, text classification, and summarization.
 
@@ -17,5 +16,5 @@ This GitHub organization hosts tools related to our NLP efforts, covering tasks 
 - https://www.youtube.com/@biomedicaltextmining3241
 
 📩 Contact: 
-- We strive for collaborations and synergies, so do not hesitate to contact any of us, we'll be happy to hear from you.
+- We strive for collaborations and synergies, so do not hesitate to contact any of us. We'll be happy to hear from you.
 
